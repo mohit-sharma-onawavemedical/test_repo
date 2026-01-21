@@ -3,10 +3,7 @@ I have deleted all the data from the m2 branch and started it as a independent b
 
 I have added some tips and quick notes for git here 
 
-# Mohit’s Mac Terminal + Git Notes (Quick Reference)
-
-## Terminal navigation (macOS)
-
+# Git Notes (Quick Reference)
 ### Where am I?
 - `pwd` — print current folder (path)
 
